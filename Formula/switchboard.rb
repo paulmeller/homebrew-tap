@@ -1,8 +1,8 @@
 class Switchboard < Formula
   desc "Launch the right coding CLI on the right account"
   homepage "https://github.com/paulmeller/switchboard"
-  url "https://github.com/paulmeller/switchboard/archive/refs/tags/v0.1.10.tar.gz"
-  sha256 "2ec629a87614b3429856d4a5e6a33555259bbc2fedb1d7d40154bf6d86d3c1e4"
+  url "https://github.com/paulmeller/switchboard/archive/refs/tags/v0.1.11.tar.gz"
+  sha256 "4c06d11c78ca8cbfb82dae4996f8ef983afcb692a82c1ab32838d3c40b0a2a15"
   license "MIT"
 
   depends_on "go" => :build
@@ -12,6 +12,6 @@ class Switchboard < Formula
   end
 
   test do
-    assert_match "0.1.10", shell_output("#{bin}/sb --version")
+    assert_match "0.1.11", shell_output("#{bin}/sb --version")
   end
 end
